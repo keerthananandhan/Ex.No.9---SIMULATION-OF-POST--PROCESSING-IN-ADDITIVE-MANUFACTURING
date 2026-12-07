@@ -36,6 +36,9 @@
 ## Output:
 <img width="1893" height="792" alt="image" src="https://github.com/user-attachments/assets/c68b2aa6-b11a-4081-a108-16f0ad240edd" />
 
+<img width="1890" height="788" alt="image" src="https://github.com/user-attachments/assets/741e97ec-0f83-4196-9b1b-717fcc2e1272" />
+
+
 <img width="1912" height="797" alt="image" src="https://github.com/user-attachments/assets/71cf8f5c-2e34-47d3-ba4c-91ecf1379738" />
 
 ### Name:KEERTHANA A
